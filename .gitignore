@@ -1,0 +1,17 @@
+.env
+*.db
+
+__pycache__/
+*.pyc
+*.pyo
+
+venv/
+.venv/
+
+instance/
+
+*.key
+*.pem
+*.p12
+
+.streamlit/secrets.toml
